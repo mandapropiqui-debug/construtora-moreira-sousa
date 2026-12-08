@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Construtora Moreira & Sousa | Casa própria em Teresina, Altos, Demerval Lobão e Timon</title>
+<meta name="claude:search" content="Biolink da Construtora Moreira & Sousa, construtora de casas populares do Piauí. A pessoa abre uma porta com fechadura eletrônica, vê a oferta de parcelas a partir de R$ 480, explora a casa em balões de vidro, compara aluguel com casa própria e pede a simulação pelo WhatsApp. Página verde e branca, toda animada, feita para celular.">
+<meta name="description" content="Casa própria em Teresina, Altos, Demerval Lobão e Timon com a Construtora Moreira & Sousa. Entrada facilitada e parcelas a partir de R$ 480,00, sujeito à análise de crédito. Faça sua simulação pelo WhatsApp (86) 99593-4227.">
+<meta name="theme-color" content="#01530B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@300..900&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"GeneralContractor","@id":"#moreira","name":"Construtora Moreira & Sousa","alternateName":["Moreira & Sousa","Moreira e Sousa"],"description":"Construtora de casas populares do Piauí. Casa própria com entrada facilitada e parcelas a partir de R$ 480,00, sujeito à análise de crédito.","slogan":"Aqui, seu sonho encontra a oportunidade certa","telephone":"+55 86 99593-4227","address":{"@type":"PostalAddress","streetAddress":"R. Prof. Pires Gayoso, 619 - Noivos","addressLocality":"Teresina","addressRegion":"PI","postalCode":"64046-350","addressCountry":"BR"},"geo":{"@type":"GeoCoordinates","latitude":-5.0865584,"longitude":-42.7773974},"areaServed":[{"@type":"City","name":"Teresina"},{"@type":"City","name":"Altos"},{"@type":"City","name":"Demerval Lobão"},{"@type":"City","name":"Timon"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"7"},"sameAs":["https://www.instagram.com/construtoramoreiraesousa/"],"hasMap":"https://www.google.com/maps/search/?api=1&query=Construtora+Moreira+%26+Sousa+Teresina"},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Ganho um salário mínimo. Dá para ter casa própria?","acceptedAnswer":{"@type":"Answer","text":"A Moreira & Sousa trabalha com o Minha Casa, Minha Vida e atende quem ganha salário mínimo com carteira assinada. A equipe faz a sua análise de crédito e mostra as condições do seu caso, sem compromisso."}},
+{"@type":"Question","name":"Quanto fica a parcela?","acceptedAnswer":{"@type":"Answer","text":"As parcelas são a partir de R$ 480,00, com entrada facilitada. O valor do seu caso depende da análise de crédito."}},
+{"@type":"Question","name":"Quem paga cartório e taxas?","acceptedAnswer":{"@type":"Answer","text":"Cartório, taxas bancárias e prefeitura ficam por conta da construtora."}},
+{"@type":"Question","name":"Onde a Moreira & Sousa tem casa?","acceptedAnswer":{"@type":"Answer","text":"Em Teresina, Altos, Demerval Lobão e Timon. Em Altos ficam o Mirante dos Altos e o Mirante dos Altos II."}}
+]}]}
+</script>
+</head>
+<body>
+
+<canvas id="silk" aria-hidden="true"></canvas>
+
+<!-- ABERTURA -->
+<div id="gate" role="dialog" aria-label="Abertura">
+  <div class="gate-in">
+    <img class="gate-logo" src="img/logo-branca.svg" alt="Construtora Moreira & Sousa" width="210" height="110">
+    <p class="gate-t"><span class="thin">A senha é</span> <b>480</b></p>
+    <div class="door" id="door">
+      <div class="door-leaf">
+        <span class="door-line"></span><span class="door-line"></span><span class="door-line"></span>
+        <div class="lock">
+          <div class="lock-led" id="lockLed"></div>
+          <div class="lock-disp" aria-live="polite"><i>4</i><i>8</i><i id="d3" class="wait">_</i></div>
+          <div class="keys" id="keys">
+            <button disabled>1</button><button disabled>2</button><button disabled>3</button>
+            <button disabled>4</button><button disabled>5</button><button disabled>6</button>
+            <button disabled>7</button><button disabled>8</button><button disabled>9</button>
+            <button disabled aria-hidden="true">&nbsp;</button><button id="k0" class="pulse" aria-label="Digitar zero e abrir a porta">0</button><button disabled aria-hidden="true"><i class="ph ph-lock-key"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="gate-h">Toque no <b>0</b> para destravar</p>
+    <button class="ghost" id="skip">Entrar direto</button>
+  </div>
+</div>
+
+<!-- MENU -->
+<nav class="menu" id="menu" aria-label="Seções">
+  <a href="#inicio" data-s="inicio"><i class="ph ph-house-line"></i><span>Início</span></a>
+  <a href="#casa" data-s="casa"><i class="ph ph-door-open"></i><span>A casa</span></a>
+  <a href="#aluguel" data-s="aluguel"><i class="ph ph-receipt"></i><span>Aluguel</span></a>
+  <a href="#consigo" data-s="consigo"><i class="ph ph-check-circle"></i><span>Consigo?</span></a>
+  <a href="#onde" data-s="onde"><i class="ph ph-map-pin"></i><span>Onde</span></a>
+  <a href="#contato" data-s="contato"><i class="ph ph-chats-circle"></i><span>Contato</span></a>
+  <b class="menu-bar" id="menuBar"></b>
+</nav>
+
+<main>
+<!-- 1 OFERTA -->
+<section id="inicio" class="sec dark hero" data-say="Essa casa pode ser sua.">
+  <div class="hero-photo slides" id="heroSlides">
+    <img class="on" src="img/casa-frente.webp" alt="Casa nova da Construtora Moreira & Sousa, fachada com varanda e porta de entrada" width="1000" height="1333">
+    <img src="img/casa-rampa.webp" alt="Casa da Moreira & Sousa vista da calçada" width="1000" height="1333">
+    <img src="img/mirante-aerea.webp" alt="Mirante dos Altos visto de cima" width="1000" height="1174">
+    <img src="img/casa-lado.webp" alt="Casa da Moreira & Sousa vista de lado" width="1000" height="1333">
+    <img src="img/mirante-casa.webp" alt="Casa do Mirante dos Altos" width="787" height="1400">
+    <img src="img/casa-sol.webp" alt="Casa da Moreira & Sousa em dia de sol" width="1000" height="1333">
+    <span class="dots"></span>
+  </div>
+  <div class="hero-body">
+    <div class="xmas" id="xmas"><i class="ph ph-gift"></i><span>Campanha de Natal no Mirante dos Altos <b>até 15/12/2026</b></span><button aria-label="Fechar aviso" id="xmasX"><i class="ph ph-x"></i></button></div>
+    <h1 class="t1"><span class="thin">Essa casa pode</span> <b>ser sua.</b></h1>
+    <p class="offer">Entrada facilitada, parcelas a partir de <span class="price">R$ <span class="roll" id="roll480" aria-label="480"><i data-d="4"></i><i data-d="8"></i><i data-d="0"></i></span>,00</span></p>
+    <p class="fine">Sujeito à análise de crédito.</p>
+    <div class="btns">
+      <a class="btn main wa" data-wa="sim" href="https://wa.me/5586995934227"><span class="rings"></span><i class="ph ph-whatsapp-logo"></i><span>Fazer minha simulação</span></a>
+      <a class="btn" href="#casa"><i class="ph ph-door-open"></i><span>Ver as casas</span></a>
+      <a class="btn" href="#onde"><i class="ph ph-map-pin"></i><span>Onde tem casa</span></a>
+      <a class="btn wide wa" data-wa="equipe" href="https://wa.me/5586995934227"><i class="ph ph-whatsapp-logo"></i><span>Falar com a equipe</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 2 A CASA EM BALÕES -->
+<section id="casa" class="sec dark balloons" data-say="Toque num balão. Cada um é um pedaço da casa.">
+  <h2 class="t2 rv"><span class="thin">A casa,</span> <b>por dentro.</b></h2>
+  <p class="sub rv">Toque num balão para ver.</p>
+  <div class="sky" id="sky" aria-label="Qualidades da casa"></div>
+  <div class="bcard" id="bcard" hidden>
+    <button class="bx" id="bcardX" aria-label="Fechar"><i class="ph ph-x"></i></button>
+    <img id="bcardImg" alt="" width="1000" height="1279">
+    <div class="bcard-t"><h3 id="bcardH"></h3><p id="bcardP"></p><small id="bcardS"></small></div>
+  </div>
+  <ul class="sr">
+    <li>2 quartos</li><li>1 banheiro</li><li>Cozinha americana revestida em cerâmica</li><li>Sala de estar e jantar integradas</li><li>Varanda</li><li>Área de serviço coberta</li><li>52,72 m² de área construída no Mirante dos Altos II</li><li>Fechadura eletrônica, padrão no Mirante dos Altos</li><li>Interruptores inteligentes, padrão no Mirante dos Altos</li><li>Alexa de brinde no Mirante dos Altos</li>
+  </ul>
+</section>
+
+<!-- 3 CASA INTELIGENTE -->
+<section id="smart" class="sec light smart" data-say="Segura o botão e pede a luz.">
+  <div class="blobs"><i></i><i></i><i></i></div>
+  <h2 class="t2 rv"><span class="thin">Pede pra Alexa</span> <b>e a luz acende.</b></h2>
+  <p class="sub rv">Fechadura eletrônica e interruptores inteligentes são padrão nas casas do Mirante dos Altos. A Alexa vai de brinde.</p>
+  <div class="room rv-s" id="room">
+    <div class="slides" id="roomSlides">
+      <img class="on" src="img/int-sala.webp" alt="Sala e jantar integrados com cozinha americana, casa do Mirante dos Altos II" width="1000" height="1279">
+      <img src="img/int-cozinha.webp" alt="Cozinha americana" width="1000" height="1279">
+      <img src="img/int-quarto.webp" alt="Quarto com janela" width="1000" height="1119">
+      <img src="img/int-balcao.webp" alt="Sala vista do balcão" width="1000" height="1067">
+    </div>
+    <span class="room-glow"></span>
+    <span class="room-tag" id="roomTag">Luz apagada</span>
+  </div>
+  <div class="voice">
+    <button class="mic" id="mic" aria-label="Segure para pedir a luz"><i class="ph ph-microphone"></i></button>
+    <div class="wave" id="wave" aria-hidden="true"></div>
+    <p class="voice-t" id="voiceT">Segure o botão e peça a luz</p>
+  </div>
+  <button class="minilock" id="minilock" aria-pressed="false"><i class="ph ph-lock-key"></i><span class="ml-dots"><b></b><b></b><b></b><b></b></span><span class="ml-t">Digite a senha e a porta destrava. Toque para testar.</span></button>
+  <p class="fine dk">Demonstração ilustrativa.</p>
+</section>
+
+<!-- 4 ALUGUEL -->
+<section id="aluguel" class="sec dark rent" data-say="Quanto de aluguel já foi embora?">
+  <h2 class="t2 rv"><span class="thin">Quanto você paga</span> <b>de aluguel hoje?</b></h2>
+  <div class="rent-ctl rv">
+    <output id="rentOut" class="rent-v">R$ 600</output>
+    <input type="range" id="rent" min="300" max="1500" step="50" value="600" aria-label="Valor do aluguel por mês">
+    <div class="rent-sc"><span>R$ 300</span><span>R$ 1.500</span></div>
+  </div>
+  <div class="printer rv-s">
+    <div class="slot"><i></i></div>
+    <div class="paper" id="paper">
+      <p class="pp-h">RECIBO DO ALUGUEL</p>
+      <p class="pp-l"><span>Em 1 ano</span><b id="r1"></b></p>
+      <p class="pp-l"><span>Em 5 anos</span><b id="r5"></b></p>
+      <p class="pp-l big"><span>Em 10 anos</span><b id="r10"></b></p>
+      <p class="pp-n">Conta simples: aluguel × meses. Sem juros nem reajuste.</p>
+      <span class="stamp" id="stamp">ESSE DINHEIRO<br>PODE PAGAR<br>A SUA CASA</span>
+    </div>
+  </div>
+  <a class="btn main wa" data-wa="rent" href="https://wa.me/5586995934227"><span class="rings"></span><i class="ph ph-whatsapp-logo"></i><span>Simular com esse valor</span></a>
+</section>
+
+<!-- 5 PASSOS -->
+<section id="passos" class="sec light steps" data-say="Do primeiro contato até a chave.">
+  <div class="blobs"><i></i><i></i><i></i></div>
+  <h2 class="t2 rv"><span class="thin">Do primeiro contato</span> <b>até a chave.</b></h2>
+  <p class="sub rv">Você não precisa entender de financiamento. A equipe acompanha cada etapa.</p>
+  <div class="track" id="track">
+    <div class="rail"><b id="railFill"></b><span class="keyico" id="keyico"><i class="ph ph-key"></i></span></div>
+    <ol>
+      <li><b>Escolha seu imóvel</b><span>Veja as casas e os empreendimentos.</span></li>
+      <li><b>Faça sua análise de crédito</b><span>A equipe confere seu caso.</span></li>
+      <li><b>Confira as condições</b><span>Entrada, parcela e prazo do seu perfil.</span></li>
+      <li><b>Assine o contrato</b><span>Cartório, taxas bancárias e prefeitura por conta da construtora.</span></li>
+      <li><b>Conquiste seu novo lar</b><span>A chave é sua.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 6 TRIAGEM -->
+<section id="consigo" class="sec dark quiz" data-say="Responde aí. É um toque por pergunta.">
+  <h2 class="t2 rv"><span class="thin">Será que</span> <b>eu consigo?</b></h2>
+  <p class="sub rv">Um toque por pergunta. Leva 20 segundos.</p>
+  <div class="q rv" data-k="Trabalho"><p>Você trabalha como?</p><div class="opts"><button>Carteira assinada</button><button>Autônomo</button><button>Aplicativo</button><button>Servidor</button></div></div>
+  <div class="q rv" data-k="Renda da família"><p>Renda da família</p><div class="opts"><button>Até 2 salários</button><button>De 2 a 4 salários</button><button>Mais de 4 salários</button></div></div>
+  <div class="q rv" data-k="FGTS"><p>Tem FGTS?</p><div class="opts"><button>Sim</button><button>Não</button><button>Não sei</button></div></div>
+  <div class="q rv" data-k="Cidade"><p>Em qual cidade?</p><div class="opts"><button>Teresina</button><button>Altos</button><button>Demerval Lobão</button><button>Timon</button></div></div>
+  <div class="q rv" data-k="Quero mudar"><p>Quando quer mudar?</p><div class="opts"><button>O quanto antes</button><button>Em até 6 meses</button><button>Sem pressa</button></div></div>
+  <div class="verdict" id="verdict" aria-live="polite">
+    <div class="vd-wait"><i class="ph ph-hourglass-medium"></i><span id="vdCount">Faltam 5 respostas</span></div>
+    <div class="vd-ok"><i class="ph ph-seal-check"></i><div><b>Dá pra simular.</b><span>A equipe confere seu caso sem compromisso.</span></div></div>
+  </div>
+  <a class="btn main wa" data-wa="quiz" href="https://wa.me/5586995934227"><span class="rings"></span><i class="ph ph-whatsapp-logo"></i><span>Enviar minhas respostas</span></a>
+  <p class="fine">Isso não é aprovação de crédito. A análise é feita pela equipe.</p>
+</section>
+
+<!-- 7 ONDE -->
+<section id="onde" class="sec light where" data-say="Toque numa cidade pra ver as casas de lá.">
+  <div class="blobs"><i></i><i></i><i></i></div>
+  <h2 class="t2 rv"><span class="thin">Onde</span> <b>tem casa.</b></h2>
+  <p class="sub rv">Toque numa cidade.</p>
+  <div class="map rv-s" id="map">
+    <svg viewBox="0 0 340 250" aria-hidden="true">
+      <path class="river" d="M118 -5 C104 40 128 78 110 122 C96 160 122 200 106 255"/>
+      <path class="road" d="M150 118 L262 72"/><path class="road" d="M150 118 L176 206"/><path class="road" d="M150 118 L92 126"/>
+      <text x="124" y="20" class="rv-t">Rio Parnaíba</text>
+    </svg>
+    <button class="pin" data-c="Teresina" style="left:44%;top:47%"><i class="ph ph-map-pin"></i><span>Teresina</span></button>
+    <button class="pin" data-c="Altos" style="left:77%;top:29%"><i class="ph ph-map-pin"></i><span>Altos</span></button>
+    <button class="pin" data-c="Demerval Lobão" style="left:52%;top:82%"><i class="ph ph-map-pin"></i><span>Demerval Lobão</span></button>
+    <button class="pin" data-c="Timon" style="left:22%;top:50%"><i class="ph ph-map-pin"></i><span>Timon</span></button>
+  </div>
+  <div class="city" id="city">
+    <!-- Altos -->
+    <div class="cp on" data-c="Altos">
+      <article class="emp">
+        <div class="cover"><img src="img/casa-rampa.webp" alt="Fachada de casa no Mirante dos Altos II" width="1000" height="1333"></div>
+        <header><div><h3>Mirante dos Altos II</h3><p>Altos, Piauí. Casas de 2 quartos, sala e jantar integrados, cozinha americana.</p></div><button class="peek" aria-expanded="false" aria-label="Ver por dentro"><i class="ph ph-eye"></i><span>Ver por dentro</span></button></header>
+        <div class="gal-w"><div class="gal">
+          <figure><img src="img/int-sala.webp" alt="Mirante dos Altos II: sala e jantar integrados" width="1000" height="1279"><figcaption>Sala e jantar integrados</figcaption></figure>
+          <figure><img src="img/int-cozinha.webp" alt="Mirante dos Altos II: cozinha americana com bancada" width="1000" height="1279"><figcaption>Cozinha americana</figcaption></figure>
+          <figure><img src="img/int-quarto.webp" alt="Mirante dos Altos II: quarto com janela" width="1000" height="1119"><figcaption>Quarto</figcaption></figure>
+          <figure><img src="img/int-balcao.webp" alt="Mirante dos Altos II: sala vista do balcão" width="1000" height="1067"><figcaption>Sala e corredor</figcaption></figure>
+          <figure><img src="img/int-porta.webp" alt="Mirante dos Altos II: entrada da casa" width="1000" height="1279"><figcaption>Entrada</figcaption></figure>
+        </div>
+        <div class="tape" id="tape"><div class="tape-body"><span class="tape-fill" id="tapeFill"></span><input type="range" min="0" max="100" value="0" id="tapeIn" aria-label="Arraste a régua para medir a casa"></div><p><span>Arraste a régua</span><b id="tapeV">0,00 m²</b></p></div>
+        <ul class="cond"><li>2 quartos</li><li>Cozinha americana</li><li>Parcelas a partir de R$ 480,00*</li><li>Entrada facilitada*</li></ul>
+        </div>
+        <a class="btn wa" data-wa="visita" data-emp="Mirante dos Altos II" href="https://wa.me/5586995934227"><i class="ph ph-whatsapp-logo"></i><span>Agendar visita</span></a>
+      </article>
+      <article class="emp">
+        <div class="cover"><img src="img/mirante-casa.webp" alt="Fachada de casa no Mirante dos Altos" width="787" height="1400"></div>
+        <header><div><h3>Mirante dos Altos</h3><p>Altos, Piauí. Fechadura eletrônica e interruptores inteligentes de padrão, Alexa de brinde.</p></div><button class="peek" aria-expanded="false" aria-label="Ver de cima"><i class="ph ph-eye"></i><span>Ver de cima</span></button></header>
+        <div class="gal-w"><div class="gal">
+                    <figure><img src="img/mirante-aerea.webp" alt="Mirante dos Altos: ruas do empreendimento vistas de cima" width="1000" height="1174"><figcaption>As ruas</figcaption></figure>
+          <figure><img src="img/mirante-telhados.webp" alt="Mirante dos Altos: casas vistas de cima" width="1000" height="889"><figcaption>As casas</figcaption></figure>
+        </div>
+        <ul class="cond"><li>Fechadura eletrônica</li><li>Interruptores inteligentes</li><li>Alexa de brinde</li><li>Parcelas a partir de R$ 480,00*</li></ul>
+        </div>
+        <a class="btn wa" data-wa="visita" data-emp="Mirante dos Altos" href="https://wa.me/5586995934227"><i class="ph ph-whatsapp-logo"></i><span>Agendar visita</span></a>
+      </article>
+    </div>
+    <div class="cp" data-c="Teresina"><article class="emp solo"><h3>Casas em Teresina</h3><p>A sede fica na R. Prof. Pires Gayoso, 619, Noivos. Peça à equipe as casas disponíveis na cidade.</p><a class="btn wa" data-wa="cidade" data-emp="Teresina" href="https://wa.me/5586995934227"><i class="ph ph-whatsapp-logo"></i><span>Ver casas em Teresina</span></a></article></div>
+    <div class="cp" data-c="Demerval Lobão"><article class="emp solo"><h3>Casas em Demerval Lobão</h3><p>A Moreira & Sousa tem imóveis em Demerval Lobão. Peça à equipe as casas disponíveis.</p><a class="btn wa" data-wa="cidade" data-emp="Demerval Lobão" href="https://wa.me/5586995934227"><i class="ph ph-whatsapp-logo"></i><span>Ver casas em Demerval Lobão</span></a></article></div>
+    <div class="cp" data-c="Timon"><article class="emp solo"><h3>Casas em Timon</h3><p>A Moreira & Sousa tem imóveis em Timon. Peça à equipe as casas disponíveis.</p><a class="btn wa" data-wa="cidade" data-emp="Timon" href="https://wa.me/5586995934227"><i class="ph ph-whatsapp-logo"></i><span>Ver casas em Timon</span></a></article></div>
+  </div>
+  <a class="chip wa" data-wa="visita" data-emp="Jardim dos Ipês" href="https://wa.me/5586995934227"><i class="ph ph-whatsapp-logo"></i><span>Perguntar sobre o Jardim dos Ipês</span></a>
+  <p class="fine dk">*Sujeito à análise de crédito.</p>
+</section>
+
+<!-- 8 ENTREGUES -->
+<section id="entregues" class="sec dark done" data-say="Mais de 500 sonhos realizados.">
+  <h2 class="t2 rv"><span class="thin">Chaves</span> <b>entregues.</b></h2>
+  <p class="count rv"><span>+</span><span class="roll" id="roll500" aria-label="500"><i data-d="5"></i><i data-d="0"></i><i data-d="0"></i></span><small>sonhos realizados, segundo o perfil oficial</small></p>
+  <div class="hang" id="hang">
+    <a class="hp" href="https://www.instagram.com/construtoramoreiraesousa/" target="_blank" rel="noopener"><span class="rope"></span><img src="img/entrega-1.webp" alt="Entrega de chave em frente à casa nova" width="1000" height="1333"><em>Entrega de chave</em></a>
+    <a class="hp" href="https://www.instagram.com/construtoramoreiraesousa/" target="_blank" rel="noopener"><span class="rope"></span><img src="img/entrega-2.webp" alt="Cliente recebendo o contrato no escritório da Moreira & Sousa" width="1000" height="1333"><em>Contrato na mão</em></a>
+  </div>
+  <div class="revs-h rv"><b>5,0</b><span class="stars" aria-label="5 estrelas"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></span><small>7 avaliações no Google</small></div>
+  <div class="revs" id="revs">
+    <blockquote><p>Excelente atendimento, esclareceram todas minhas dúvidas e consegui seguir com segurança na realização do meu sonho.</p><footer><b>Amanda de Sousa</b><span>5 estrelas · há um mês no Google</span></footer></blockquote>
+    <blockquote><p>Gostei do excelente trabalho da Construtora. Pessoas profissionais que estiveram disponíveis sempre para me auxiliar na compra do meu imóvel.</p><footer><b>Filipe Monteiro</b><span>5 estrelas · há um mês no Google</span></footer></blockquote>
+    <blockquote><p>Uma empresa comprometida com a realização do sonho da casa própria. Destaco a dedicação da equipe, o profissionalismo e o compromisso.</p><footer><b>Paulo César</b><span>5 estrelas · há um mês no Google</span></footer></blockquote>
+    <blockquote><p>Admirável em tudo que faz, e faz tudo com excelência, estão de parabéns.</p><footer><b>Francilene Pereira da Silva</b><span>5 estrelas · há um mês no Google</span></footer></blockquote>
+    <blockquote><p>Atenciosa e resolutiva com seus clientes.</p><footer><b>Francisco Filho</b><span>5 estrelas · há um mês no Google</span></footer></blockquote>
+    <blockquote><p>Atendimento de extrema qualidade!</p><footer><b>Kauã Santos</b><span>5 estrelas · há um mês no Google</span></footer></blockquote>
+    <blockquote><p>Ótimo preço.</p><footer><b>Henrique Santos</b><span>5 estrelas · há um mês no Google</span></footer></blockquote>
+  </div>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Construtora+Moreira+%26+Sousa+Teresina" target="_blank" rel="noopener"><i class="ph ph-google-logo"></i><span>Ver todas no Google</span></a>
+</section>
+
+<!-- 9 DÚVIDAS -->
+<section id="duvidas" class="sec light faq" data-say="Ficou com dúvida? Toque na pergunta.">
+  <div class="blobs"><i></i><i></i><i></i></div>
+  <h2 class="t2 rv"><span class="thin">Ficou</span> <b>com dúvida?</b></h2>
+  <div class="qa rv"><button aria-expanded="false"><span>Ganho um salário mínimo. Dá para ter casa própria?</span><i class="ph ph-plus"></i></button><div class="ans"><div><p>A Moreira & Sousa trabalha com o Minha Casa, Minha Vida e atende quem ganha salário mínimo com carteira assinada. A equipe faz a sua análise de crédito e mostra as condições do seu caso, sem compromisso.</p></div></div></div>
+  <div class="qa rv"><button aria-expanded="false"><span>Trabalho por conta ou em aplicativo. E agora?</span><i class="ph ph-plus"></i></button><div class="ans"><div><p>A análise de crédito é feita caso a caso. Chame a equipe no WhatsApp e conte como você trabalha.</p></div></div></div>
+  <div class="qa rv"><button aria-expanded="false"><span>Quanto fica a parcela?</span><i class="ph ph-plus"></i></button><div class="ans"><div><p>As parcelas são a partir de R$ 480,00, com entrada facilitada. O valor do seu caso depende da análise de crédito.</p></div></div></div>
+  <div class="qa rv"><button aria-expanded="false"><span>Quem paga cartório e taxas?</span><i class="ph ph-plus"></i></button><div class="ans"><div><p>Cartório, taxas bancárias e prefeitura ficam por conta da construtora.</p></div></div></div>
+  <div class="qa rv"><button aria-expanded="false"><span>Em quanto tempo recebo a casa?</span><i class="ph ph-plus"></i></button><div class="ans"><div><p>Segundo a construtora, em post de 22/09/2026: de 30 a 40 dias quando o imóvel já está pronto, ou até 12 meses depois de assinar com o banco quando a casa ainda vai ser construída. O prazo do seu caso é o do contrato.</p></div></div></div>
+  <div class="qa rv"><button aria-expanded="false"><span>Onde tem casa?</span><i class="ph ph-plus"></i></button><div class="ans"><div><p>Em Teresina, Altos, Demerval Lobão e Timon. Em Altos ficam o Mirante dos Altos e o Mirante dos Altos II.</p></div></div></div>
+</section>
+
+<!-- 10 CONTATO -->
+<section id="contato" class="sec dark contact" data-say="Chama a gente. A simulação é sem compromisso.">
+  <img class="ct-logo rv" src="img/logo-branca.svg" alt="Construtora Moreira & Sousa" width="190" height="100">
+  <h2 class="t2 rv"><span class="thin">Seu sonho,</span> <b>nosso compromisso.</b></h2>
+  <a class="btn main wa" data-wa="sim" href="https://wa.me/5586995934227"><span class="rings"></span><i class="ph ph-whatsapp-logo"></i><span>(86) 99593-4227</span></a>
+  <div class="grid2">
+    <a class="btn sm" href="https://www.instagram.com/construtoramoreiraesousa/" target="_blank" rel="noopener"><i class="ph ph-instagram-logo"></i><span>Instagram</span></a>
+    <a class="btn sm" href="https://www.google.com/maps/search/?api=1&query=R.+Prof.+Pires+Gayoso,+619+-+Noivos,+Teresina+-+PI" target="_blank" rel="noopener"><i class="ph ph-map-pin"></i><span>Sede em Teresina</span></a>
+    <a class="btn sm" href="https://www.google.com/maps/search/?api=1&query=Av.+Francisco+Raulino,+1411,+Altos+-+PI" target="_blank" rel="noopener"><i class="ph ph-map-pin"></i><span>Escritório em Altos</span></a>
+    <a class="btn sm" href="https://www.google.com/maps/search/?api=1&query=Construtora+Moreira+%26+Sousa+Teresina" target="_blank" rel="noopener"><i class="ph ph-star"></i><span>Avaliações</span></a>
+  </div>
+  <p class="hours"><i class="ph ph-clock"></i> Atendimento até 17h30, segundo o Google</p>
+  <address>Construtora Moreira & Sousa. R. Prof. Pires Gayoso, 619, Noivos, Teresina, PI, 64046-350. Escritório em Altos: Av. Francisco Raulino, 1411. WhatsApp (86) 99593-4227.</address>
+  <p class="legal">Condições sujeitas à análise de crédito e às regras do programa. Valores de referência do perfil oficial, consultados em dezembro/2026.</p>
+</section>
+</main>
+
+<!-- MASCOTE -->
+<div class="masc" id="masc" aria-hidden="true"><img src="img/ms-branca.svg" alt="" width="46" height="44"><p id="mascT"></p></div>
+
+<script src="app.js"></script>
+</body>
+</html>
